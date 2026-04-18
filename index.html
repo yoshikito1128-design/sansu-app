@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>さんすう大冒険</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div id="app">
+        <!-- メニュー画面 -->
+        <div id="screen-menu" class="screen active">
+            <h1>さんすう大冒険</h1>
+            <p>けいさんと ぶんしょうだいを といて<br>どうぶつを あつめよう！</p>
+            <button id="btn-start">ゲームをはじめる</button>
+            <button id="btn-collection" class="secondary">どうぶつずかん</button>
+        </div>
+
+        <!-- プレイ画面 -->
+        <div id="screen-play" class="screen">
+            <div class="score-board">せいかい：<span id="score">0</span> / 5</div>
+            <div id="question-container" class="question-text">
+                <!-- ここに問題が表示されます -->
+            </div>
+            <div id="choices-container" class="choices">
+                <!-- ここに選択肢ボタンが表示されます -->
+            </div>
+
+            <!-- 正解・不正解アニメーション用 -->
+            <div id="feedback" class="feedback">⭕️</div>
+        </div>
+
+        <!-- 結果画面 -->
+        <div id="screen-result" class="screen">
+            <h2>クリア！</h2>
+            <p>よくがんばったね！</p>
+            <div id="reward-container">
+                <p>あたらしい どうぶつを なかまにしたよ！</p>
+                <img id="reward-image" class="animal-image" src="" alt="どうぶつ" />
+                <p id="reward-name" style="font-weight: bold; font-size: 1.5rem;"></p>
+            </div>
+            <button id="btn-back-to-menu">メニューにもどる</button>
+        </div>
+
+        <!-- 図鑑画面 -->
+        <div id="screen-collection" class="screen">
+            <h2>どうぶつずかん</h2>
+            <div id="collection-state-container">
+                <!-- Loading, Empty, Error状態を表示 -->
+            </div>
+            <div id="collection-grid" class="collection-grid">
+                <!-- ここに獲得した動物が表示されます -->
+            </div>
+            <button id="btn-back-to-menu-from-collection">メニューにもどる</button>
+        </div>
+    </div>
+
+    <!-- JavaScriptを読み込む -->
+    <script src="js/mathLogic.js"></script>
+    <script src="js/gameState.js"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>
